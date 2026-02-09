@@ -1,0 +1,1 @@
+import{Component}from"react";export class FailureBoundary extends Component{state={failed:false};static getDerivedStateFromError(){return{failed:true};}render(){return this.state.failed?<main dir="rtl"><h1>بازیابی تمرکز</h1><p>داده‌های شما باقی مانده‌اند؛ صفحه را دوباره بارگذاری کنید.</p></main>:this.props.children;}}
