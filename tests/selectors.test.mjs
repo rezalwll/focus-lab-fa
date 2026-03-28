@@ -1,0 +1,1 @@
+import test from"node:test";import assert from"node:assert/strict";import{createSummarySelector}from"../src/domain/selectors.mjs";test("summary selector preserves identity for unchanged input",()=>{const select=createSummarySelector(),items=[];assert.equal(select(items),select(items))});

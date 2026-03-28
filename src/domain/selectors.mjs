@@ -1,0 +1,1 @@
+export function createSummarySelector(){let previousInput,previousOutput;return(sessions)=>{if(sessions===previousInput)return previousOutput;previousInput=sessions;previousOutput={count:sessions.length,minutes:sessions.reduce((sum,item)=>sum+item.minutes,0)};return previousOutput;};}
