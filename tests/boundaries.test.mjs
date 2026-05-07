@@ -1,0 +1,1 @@
+import test from"node:test";import assert from"node:assert/strict";import{clampMinutes}from"../src/domain/minutes.mjs";import{focusScore}from"../src/domain/focus-score.mjs";test("invalid numeric input stays safe",()=>{assert.equal(clampMinutes("not-a-number"),0);assert.equal(focusScore({planned:0,completed:50,interruptions:-1}),0)});
